@@ -1,4 +1,4 @@
 # apnacollege-demo
 This is my second repo.
 <br>
-author - Aradhya Singh
+author - Aradhya (Apna Collage)
